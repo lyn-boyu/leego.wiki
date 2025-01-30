@@ -26,4 +26,4 @@ The **LeetCode Practice Statistics** page provides a comprehensive view of your 
 <img width="932" alt="image" src="https://github.com/user-attachments/assets/4c0e85d2-3713-4eb6-bb89-ffd258bb93f6" />
 
 
-This page helps maintain **consistent learning habits, optimize review timing, and improve coding proficiency** through structured tracking and analytics. 🚀
+This statistics page helps maintain **consistent learning habits, optimize review timing, and improve coding proficiency** through structured tracking and analytics. 🚀
