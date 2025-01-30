@@ -1,4 +1,4 @@
-### **LeetCode Practice Statistics - Feature Overview**  
+### **LeeGo LeetCode Practice Statistics - Feature Overview**  
 
 The **LeetCode Practice Statistics** page provides a comprehensive view of your coding practice, enabling effective tracking, analysis, and optimization of your learning process.  
 
