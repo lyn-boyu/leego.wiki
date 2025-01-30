@@ -13,7 +13,8 @@ The **LeetCode Practice Statistics** page provides a comprehensive view of your 
 - **📅 Heatmap Visualization**  
   - Provides an **interactive heatmap** showing daily practice activity.  
   - Hover over each day to view detailed problem-solving history.  
-<img width="1274" alt="image" src="https://github.com/user-attachments/assets/3daa3d82-6d74-498d-b892-082e66cde228" />
+<img width="1285" alt="image" src="https://github.com/user-attachments/assets/3cb02d30-4fd7-40c9-bf20-360b06ab1368" />
+
 
 
 
