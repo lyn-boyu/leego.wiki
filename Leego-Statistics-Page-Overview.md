@@ -14,7 +14,8 @@ The **LeetCode Practice Statistics** page provides a comprehensive view of your 
 - **📅 Heatmap Visualization**  
   - Provides an **interactive heatmap** showing daily practice activity.  
   - Hover over each day to view detailed problem-solving history.  
-<img width="1285" alt="image" src="https://github.com/user-attachments/assets/3cb02d30-4fd7-40c9-bf20-360b06ab1368" />
+<img width="1287" alt="image" src="https://github.com/user-attachments/assets/b64e514b-d61d-4e93-868a-7f0cfd0b0701" />
+
 
 
 
@@ -22,8 +23,8 @@ The **LeetCode Practice Statistics** page provides a comprehensive view of your 
 - **⏳ Spaced Repetition & Review System**  
   - Automatically schedules problem reviews based on learning retention principles.  
   - Highlights problems that need **immediate review** and provides a list of **upcoming reviews**.  
- 
-<img width="1318" alt="image" src="https://github.com/user-attachments/assets/e799cab4-7afc-426a-877b-b3169e96f6e3" />
+<img width="1285" alt="image" src="https://github.com/user-attachments/assets/3cb02d30-4fd7-40c9-bf20-360b06ab1368" />
+
 
 - **🔍 Practice Timeline**  
   - Logs each coding session with **timestamps, problem details, applied approaches, and solution status**.  
