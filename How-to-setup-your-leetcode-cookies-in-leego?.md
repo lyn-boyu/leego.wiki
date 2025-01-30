@@ -1,4 +1,5 @@
- # Setting Up Cookies (Recommended Method)
+### Setting Up Cookies (Recommended Method)
+
 1. Open Chrome/Edge and go to [leetcode.com](https://leetcode.com)
 2. Log in to your LeetCode account
 3. Open DevTools:
