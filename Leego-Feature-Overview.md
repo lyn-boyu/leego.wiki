@@ -1,0 +1,29 @@
+### **LeetCode Practice Statistics - Feature Overview**  
+
+The **LeetCode Practice Statistics** page provides a comprehensive view of your coding practice, enabling effective tracking, analysis, and optimization of your learning process.  
+
+#### **📊 Key Features**  
+
+- **🔥 Streak Tracking**  
+  - Displays your **current and longest practice streaks** to encourage consistency.  
+<img width="1272" alt="image" src="https://github.com/user-attachments/assets/65406d00-670f-48f0-ab14-2c2d95e30d00" />
+
+- **📅 Heatmap Visualization**  
+  - Provides an **interactive heatmap** showing daily practice activity.  
+  - Hover over each day to view detailed problem-solving history.  
+<img width="1338" alt="image" src="https://github.com/user-attachments/assets/475088fa-7382-4a41-85cb-252e80de50b2" />
+
+
+- **⏳ Spaced Repetition & Review System**  
+  - Automatically schedules problem reviews based on learning retention principles.  
+  - Highlights problems that need **immediate review** and provides a list of **upcoming reviews**.  
+ 
+<img width="1318" alt="image" src="https://github.com/user-attachments/assets/e799cab4-7afc-426a-877b-b3169e96f6e3" />
+
+- **🔍 Practice Timeline**  
+  - Logs each coding session with **timestamps, problem details, applied approaches, and solution status**.  
+  - Tracks **time complexity and space complexity** of submitted solutions.  
+<img width="932" alt="image" src="https://github.com/user-attachments/assets/4c0e85d2-3713-4eb6-bb89-ffd258bb93f6" />
+
+
+This page helps maintain **consistent learning habits, optimize review timing, and improve coding proficiency** through structured tracking and analytics. 🚀
