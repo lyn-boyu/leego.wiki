@@ -6,7 +6,8 @@ The **LeetCode Practice Statistics** page provides a comprehensive view of your 
 
 - **🔥 Streak Tracking**  
   - Displays your **current and longest practice streaks** to encourage consistency.  
-<img width="1276" alt="image" src="https://github.com/user-attachments/assets/fddbb7fa-2f47-4ec4-a850-d0124c1662f6" />
+<img width="1296" alt="image" src="https://github.com/user-attachments/assets/23977ed4-3ba7-4667-8ce5-3b031b85d882" />
+
 
 
 
